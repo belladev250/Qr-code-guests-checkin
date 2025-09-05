@@ -4,13 +4,14 @@
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build",
+    "build": "node init && vue-cli-service build",
     "lint": "vue-cli-service lint"
   },
   "dependencies": {
     "@heroicons/vue": "^2.2.0",
     "@vuepic/vue-datepicker": "^11.0.2",
     "core-js": "^3.8.3",
+    "emailjs": "^4.0.3",
     "firebase": "^11.9.1",
     "lucide-vue-next": "^0.525.0",
     "pinia": "^3.0.3",
